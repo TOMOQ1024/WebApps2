@@ -8,29 +8,43 @@ allowBuilds:
   sharp: false
   unrs-resolver: false
 minimumReleaseAgeExclude:
-  - jquery@3.0.0
-  - jquery@3.4.0
-  - jquery@3.5.0
-  - tmp@0.2.4
+  - jquery@3.0.0 || 3.4.0 || 3.5.0
+  - tmp@0.2.4 || 0.2.6
   - next-mdx-remote@6.0.0
-  - next@16.2.3
+  - next@16.2.3 || 16.2.5 || 16.2.6 || 16.2.11 || 16.3.3 || 16.3.6 || 16.3.8 || 16.4.1 || 16.4.5
   - follow-redirects@1.15.12
-  - axios@1.15.0
-  - postcss@8.5.10
+  - axios@1.15.0 || 1.15.1 || 1.15.2
+  - postcss@8.5.10 || 8.5.18 || 8.5.23
   - mathjs@15.2.0
-  - axios@1.15.1
-  - axios@1.15.2
-  - next@16.2.5
-  - next@16.2.6
-  - ws@8.20.1
-  - tmp@0.2.6
+  - ws@8.20.1 || 8.21.0
+  - esbuild@0.28.1
+  - tar@7.5.16 || 7.5.17 || 7.5.18 || 7.5.19 || 7.5.21
+  - js-yaml@3.15.0 || 3.15.1 || 3.15.2 || 4.1.2 || 4.3.0 || 4.3.1 || 4.3.2
+  - '@babel/core@7.29.1'
+  - brace-expansion@1.1.16 || 1.1.17 || 1.1.18 || 1.1.19 || 1.1.20 || 1.1.21 || 2.1.2 || 2.1.3 || 2.1.4 || 2.1.5 || 2.1.6 || 2.1.7
+  - sharp@0.35.0 || 0.35.4 || 0.35.5
+  - nanoid@3.3.16 || 3.3.18
+  - browserslist@4.28.7
+  - '@humanfs/node@0.16.8'
+  - '@xmldom/xmldom@0.8.14 || 0.8.15'
+  - fflate@0.6.11 || 0.8.3
+  - immutable@5.1.8
+  - baseline-browser-mapping@2.11.0
+  - katex@0.18.2
+  - source-map-js@1.2.2
+  - zod@4.6.6
+  - glob@14.0.2
+  - minimatch@11.0.1
 overrides:
+  glob@>=9.0.0 <=14.0.1: ^14.0.2
   jquery@>=1.0.3 <3.5.0: ^3.5.0
   jquery@>=1.1.4 <3.4.0: ^3.4.0
   jquery@>=1.12.0 <3.5.0: ^3.5.0
   jquery@>=1.12.3 <3.0.0: ^3.0.0
+  katex@>=0.11.0 <0.18.2: ^0.18.2
   mathjs@>=13.1.0 <15.2.0: ^15.2.0
   mathjs@>=13.1.1 <15.2.0: ^15.2.0
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
   next-mdx-remote@>=4.3.0 <6.0.0: ^6.0.0
   postcss@<8.5.10: ^8.5.10
   tmp@<=0.2.3: ^0.2.4
